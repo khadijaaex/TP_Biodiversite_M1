@@ -21,7 +21,7 @@ and keep a record of changes.
 The totals have been checked:
 Site A: 27 individuals.
 Site B: 31 individuals.
-Verified by: collaborator's name.
+Verified by: collaborator's BENALI Serine.
 
 ## Review Questions
 
