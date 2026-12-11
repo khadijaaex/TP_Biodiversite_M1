@@ -10,7 +10,7 @@ Uploaded the CSV file.
 The dataset includes two sites and three species.
 
 ## Results
-Site_A contains 25 observed individuals.
+Site_A contains 27 observed individuals.
 Site B contains 31 observed individuals.
 
 ## Conclusion
