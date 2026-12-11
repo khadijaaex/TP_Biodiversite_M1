@@ -19,3 +19,6 @@ Speciality:BC
 ## Note
 The data are fictional and intended
 for teaching purposes only.
+
+## Project Status
+The data and report have been checked by both partners.
