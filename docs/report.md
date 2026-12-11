@@ -16,3 +16,9 @@ Site B contains 31 observed individuals.
 ## Conclusion
 This project allows us to share data
 and keep a record of changes.
+
+## Partner Verification
+The totals have been checked:
+Site A: 27 individuals.
+Site B: 31 individuals.
+Verified by: collaborator's name.
